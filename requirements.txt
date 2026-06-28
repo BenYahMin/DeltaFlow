@@ -1,0 +1,7 @@
+ccxt==4.0.138
+pandas==2.0.3
+numpy==1.24.3
+statsmodels==0.14.0
+arch==5.4.1
+pytest==7.4.0
+scipy==1.11.1
