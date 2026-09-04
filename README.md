@@ -27,29 +27,35 @@ Ensure you are using Python 3.11+ (Fully verified on Python 3.14). Install the m
 pip install pandas numpy arch statsmodels customtkinter requests
 🚀 Execution & Operational Modes
 DeltaFlow supports multiple operational workflows depending on your environment needs. Navigate into your workspace directory first:
+```
 
-PowerShell
+```PowerShell
 cd C:\Users\benja\Documents\Main\deltaflow
+```
 1. Launch the Visual Monitoring Dashboard (Recommended)
 Spawns a dark-mode graphical user interface to monitor the engine parameters visually. It starts the background worker loop automatically and updates tables live every 3 seconds:
 
-PowerShell
+```PowerShell
 python dashboard_ui.py
+```
 2. Run Headless Continuous Core Daemon
 Launches an autonomous command-line process that sleeps and self-corrects until the closing tick of the next hourly market candle:
 
-PowerShell
+```PowerShell
 python worker_loop.py
+```
 3. Run a Single Test-Trace Pass
 Orchestrates a single discrete data-ingestion, estimation, persistence, and messaging run sequence:
 
-PowerShell
+```PowerShell
 python run_pipeline.py
+```
 4. Execute the System Test Suite
 Runs the internal unit tests to validate system integrity and verify math convergence loops are performing perfectly:
 
-PowerShell
+```PowerShell
 python test_deltaflow.py
+```
 📋 Sample Run Metric Record Output
 When running, the execution pipeline generates clean, highly detailed, scannable structural summary diagnostics:
 
